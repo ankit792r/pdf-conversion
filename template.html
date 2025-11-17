@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dewwi Deliverer Contract</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+      }
+
+      .header {
+        background: #0a57ff;
+        color: white;
+        padding: 32px 40px;
+        font-size: 32px;
+        font-weight: 700;
+      }
+
+      .container {
+        background: white;
+        padding: 40px;
+        max-width: 900px;
+        margin: 0 auto;
+      }
+
+      h2 {
+        font-size: 18px;
+        margin-bottom: 6px;
+        margin-top: 32px;
+      }
+
+      p {
+        margin: 0 0 15px 0;
+        line-height: 1.6;
+        font-size: 15px;
+      }
+
+      .signature-section {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 60px;
+      }
+
+      .signature-box {
+        width: 48%;
+        font-size: 15px;
+      }
+
+      .blank-text {
+        border-bottom: 1px solid #999;
+        padding: 8px 6px;
+        min-height: 24px;
+        background: #f2f3f7;
+        margin-bottom: 6px;
+      }
+
+      .label {
+        font-size: 14px;
+        color: #555;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="header">Dewwi Deliverer Contract</div>
+
+    <div class="container">
+      <h2>Termination:</h2>
+      <p>
+        Either party may terminate the contract in writing if the other party
+        breaches any material obligation. In the event of termination, the
+        client is responsible for payment of all services rendered up to the
+        termination date.
+      </p>
+
+      <h2>Portfolio and Promotion:</h2>
+      <p>
+        Mchiaga Tasvar Shater retains the right to showcase the project in its
+        portfolio, AFTER the project has been completed and approved by
+        <em>{{clientName}}</em>.
+      </p>
+
+      <h2>Final Deliverables:</h2>
+      <p>
+        The final UI/UX design will be delivered in a mutually agreed-upon
+        format. Any additional deliverables beyond the project scope may incur
+        additional charges.
+      </p>
+
+      <h2>Client Approval:</h2>
+      <p>
+        The client is responsible for final approval of the UI/UX design. Once
+        approved, any changes requested may incur additional charges of between
+        ₦5,000 – ₦15,000 depending on the change.
+      </p>
+
+      <h2>Project Status Update</h2>
+      <p>
+        There will be a project status update every 6 days, in the form of a
+        Google Meets meeting to review what has been done on the project. The
+        time will be determined and agreed upon by both parties.
+      </p>
+
+      <h2>Governing Law:</h2>
+      <p>
+        This agreement shall be governed by and construed in accordance with the
+        laws of
+        <em>{{country}}</em>.
+      </p>
+
+      <p>
+        Thank you for the opportunity to quote on this project. If you have any
+        questions about the estimate or my work, please contact me at any time.
+      </p>
+
+      <p>
+        In witness whereof, the parties hereto have executed this Agreement as
+        of the day and year first below written.
+      </p>
+
+      <div class="signature-section">
+        <div class="signature-box">
+          <div class="blank-text">{{signature}}</div>
+          <div class="label">Signature</div>
+        </div>
+
+        <div class="signature-box">
+          <div class="blank-text">{{date}}</div>
+          <div class="label">Date</div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

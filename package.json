@@ -1,0 +1,17 @@
+{
+  "name": "pdf-tet",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@signpdf/placeholder-plain": "^3.2.5",
+    "@signpdf/signer-p12": "^3.2.4",
+    "@signpdf/signpdf": "^3.2.5",
+    "handlebars": "^4.7.8",
+    "html-pdf": "^3.0.1",
+    "pdf-lib": "^1.17.1",
+    "wkhtmltopdf": "^0.4.0"
+  }
+}

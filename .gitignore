@@ -1,0 +1,6 @@
+node_modules
+output.pdf
+
+mycert.p12
+mycert.crt
+mykey.key
